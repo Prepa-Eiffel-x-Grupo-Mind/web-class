@@ -1,0 +1,71 @@
+:root {
+  --images-size: 30em;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(240, 240, 240);
+}
+
+h1 {
+  width: 100%;
+  background-color: white;
+  margin: 0;
+  padding: 1em;
+  position: fixed;
+  box-shadow: 1px 0 3px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  font-size: 2em;
+}
+
+body > .container {
+  margin-top: 6em;
+  padding-bottom: 2em;
+  align-self: center;
+  justify-self: center;
+}
+
+.gallery {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 32em 32em 32em;
+}
+
+.image {
+  margin-top: 2em;
+  border-radius: 0.3em;
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.3);
+  width: var(--images-size);
+  height: var(--images-size);
+  background-position: center;
+  background-size: cover;
+}
+
+[id="1"] {
+  background-image: url("img/1.webp");
+}
+[id="2"] {
+  background-image: url("img/2.webp");
+}
+[id="3"] {
+  background-image: url("img/3.webp");
+}
+[id="4"] {
+  background-image: url("img/4.webp");
+}
+[id="5"] {
+  background-image: url("img/5.webp");
+}
+[id="6"] {
+  background-image: url("img/6.webp");
+}
+[id="7"] {
+  background-image: url("img/7.webp");
+}
+[id="8"] {
+  background-image: url("img/8.webp");
+}
