@@ -44,28 +44,3 @@ body > .container {
   background-position: center;
   background-size: cover;
 }
-
-[id="1"] {
-  background-image: url("img/1.webp");
-}
-[id="2"] {
-  background-image: url("img/2.webp");
-}
-[id="3"] {
-  background-image: url("img/3.webp");
-}
-[id="4"] {
-  background-image: url("img/4.webp");
-}
-[id="5"] {
-  background-image: url("img/5.webp");
-}
-[id="6"] {
-  background-image: url("img/6.webp");
-}
-[id="7"] {
-  background-image: url("img/7.webp");
-}
-[id="8"] {
-  background-image: url("img/8.webp");
-}

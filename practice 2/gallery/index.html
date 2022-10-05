@@ -6,20 +6,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="/main.css" type="text/css" />
     <link rel="stylesheet" href="images.css" type="text/css" />
+    <script type="text/javascript">
+      function onImageClick(event) {
+        let url = event.target.src;
+        alert(url);
+      }
+    </script>
     <title>Gallery</title>
   </head>
   <body>
     <h1>Landscapes</h1>
     <div class="container">
       <main class="gallery">
-        <div class="image" id="1"></div>
-        <div class="image" id="2"></div>
-        <div class="image" id="3"></div>
-        <div class="image" id="4"></div>
-        <div class="image" id="5"></div>
-        <div class="image" id="6"></div>
-        <div class="image" id="7"></div>
-        <div class="image" id="8"></div>
+        <img onclick="onImageClick(event)" src="img/1.webp" class="image" />
+        <img onclick="onImageClick(event)" src="img/2.webp" class="image" />
+        <img onclick="onImageClick(event)" src="img/3.webp" class="image" />
+        <img onclick="onImageClick(event)" src="img/4.webp" class="image" />
+        <img onclick="onImageClick(event)" src="img/5.webp" class="image" />
+        <img onclick="onImageClick(event)" src="img/6.webp" class="image" />
+        <img onclick="onImageClick(event)" src="img/7.webp" class="image" />
+        <img onclick="onImageClick(event)" src="img/8.webp" class="image" />
       </main>
     </div>
   </body>
