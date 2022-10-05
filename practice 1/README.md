@@ -11,17 +11,11 @@ In this class we use HTML elements to display images videos and play sounds.
 
 ## Practice 1
 
+To add a video, an image and sound to a web page.
+
 ### Prerequisites
 
-- To have [Git](https://git-scm.com/downloads) installed
-- To have an [account in GitHub](https://github.com/signup)
-- To have and [SSH credential configured](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
+- To have [vscode](https://code.visualstudio.com/download) installed
+- To have the extension [live server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) installed in vscode
 
-### Steps to upload your practice
-
-1. Download this repository `git clone git@github.com:chris-cadev/c1-first-html-web-page.git`
-2. Create a new directory and name it as you want
-3. Add the HTML files need to run your web page
-4. Create a branch `git checkout -b practices/<student-name>/1`
-5. Create a commit
-6. Upload the changes
+[GO MAIN COURSE PAGE](/README.md)
